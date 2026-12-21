@@ -1,0 +1,7 @@
+node_modules
+dist
+.env.local
+*.log
+tsconfig.tsbuildinfo
+# PDF reports stay on our own computers (not published)
+public/reports
